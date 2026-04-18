@@ -1,0 +1,21 @@
+# ~/.blti/config.yaml
+# BLTI global configuration — run /blt:config to edit interactively.
+version: 0.1
+
+# Default language for new projects (overridable per project at /blt:start)
+default_language: python
+
+# Comment tag scanned in src/ and notebooks/ files
+# Change to match your existing comment style, e.g. "LEARN:" or "NOTE:"
+insight_tag: "BLT:"
+
+# Library — opt-in only. Disabled by default.
+# When enabled, /blt:complete appends to CONCEPTS.md at library_path.
+# /blt:library and /blt:revisit browse completed projects there.
+library:
+  enabled: false
+  path: ~/blti-library
+
+# Spike settings
+spike:
+  gitignore: true   # auto-add .blt-spike/ to .gitignore on /blt:spike

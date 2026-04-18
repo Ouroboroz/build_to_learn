@@ -1,0 +1,23 @@
+{
+  "name": "build-to-learn",
+  "version": "0.1.0",
+  "description": "Build To Learn — a framework for understanding concepts deeply by building them, powered by Claude Code skills",
+  "bin": {
+    "build-to-learn": "bin/install.js"
+  },
+  "scripts": {
+    "install-skill": "bash scripts/install.sh",
+    "uninstall-skill": "bash scripts/uninstall.sh",
+    "install-hooks": "bash scripts/install-hooks.sh",
+    "uninstall-hooks": "bash scripts/uninstall-hooks.sh"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["claude", "claude-code", "skills", "learning", "blt", "build-to-learn"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hbyang2000/build-to-learn"
+  }
+}
